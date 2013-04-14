@@ -1,0 +1,5 @@
+bin\Debug\MCBPopMail.dll
+bin\Debug\MCBPopMail.pdb
+obj\Debug\ResolveAssemblyReference.cache
+obj\Debug\MCBPopMail.dll
+obj\Debug\MCBPopMail.pdb
